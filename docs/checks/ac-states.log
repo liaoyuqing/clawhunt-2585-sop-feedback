@@ -1,7 +1,7 @@
-AC｜状态项｜期望值｜实测值｜证据文件
-AC1｜列表页截图｜feedback-list.png 存在且可读｜存在，1600×1261 视图（视口 1440×900、DPR 2），画面含 3 个模板分组、8 条反馈、筛选栏｜docs/screenshots/feedback-list.png
+﻿AC｜状态项｜期望值｜实测值｜证据文件
+AC1｜列表页截图｜feedback-list.png 存在且可读｜存在，2880×2270 像素（视口 1440×900、DPR 2），画面含 3 个模板分组、8 条反馈、筛选栏｜docs/screenshots/feedback-list.png
 AC1｜列表分组层级｜模板分组 3 个、步骤分组 7 个｜3 个模板分组（会员入驻引导/会员走访/资源对接）、7 个步骤分组｜docs/screenshots/feedback-list.png
-AC1｜详情抽屉截图｜feedback-detail-drawer.png 存在且可读｜存在，2590×1619（DPR 2），画面含反馈内容/提出人/所在实例/指引快照/处理区｜docs/screenshots/feedback-detail-drawer.png
+AC1｜详情抽屉截图｜feedback-detail-drawer.png 存在且可读｜存在，2880×1800 像素（DPR 2），画面含反馈内容/提出人/所在实例/指引快照/处理区｜docs/screenshots/feedback-detail-drawer.png
 AC1｜抽屉必填四项｜内容、提出人、实例链接、指引快照均在抽屉内渲染｜4 项全部命中，快照区块与实例链接各 1 处｜docs/evidence/screenshots.log
 AC2｜空回复点击不采纳｜不写入、状态保持 pending、给出错误提示｜错误提示「不采纳必须填写回复，未填写不能提交」，状态仍为 pending，reply 仍为 null｜docs/evidence/npm-test.log
 AC2｜纯空格回复走适配层｜返回 ok=false 且不落库｜ok=false，状态 pending，reply 为 null｜docs/evidence/npm-test.log
@@ -12,3 +12,4 @@ AC3｜未勾选时不进入草稿｜release_notes 不含该反馈｜断言 not.t
 工程｜npm test｜EXIT=0，8 条用例全通过｜EXIT=0，Test Files 3 passed，Tests 8 passed｜docs/evidence/npm-test.log
 工程｜npm run typecheck｜EXIT=0｜EXIT=0，无诊断输出｜docs/evidence/npm-typecheck.log
 工程｜npm run build｜EXIT=0 且产出 dist｜EXIT=0，产出 dist/index.html 与 assets｜docs/evidence/npm-build.log
+
