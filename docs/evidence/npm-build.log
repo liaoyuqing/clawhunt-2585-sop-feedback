@@ -1,0 +1,16 @@
+﻿\$ npm run build
+
+> sop-feedback-console@0.1.0 build
+> vite build
+
+vite v7.3.8 building client environment for production...
+transforming...
+✓ 3902 modules transformed.
+rendering chunks...
+computing gzip size...
+dist/index.html                   0.42 kB │ gzip:   0.32 kB
+dist/assets/index-JsH3Bqej.css  146.66 kB │ gzip:  16.24 kB
+dist/assets/index-D2Fe5jr5.js   442.30 kB │ gzip: 140.90 kB
+✓ built in 47.96s
+
+EXIT=0

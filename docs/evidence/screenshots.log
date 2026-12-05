@@ -1,0 +1,7 @@
+﻿$ node scripts/screenshot.mjs (预览服务 4173，视口 1440x900)
+feedback-list.png :: 共 8 条反馈 :: templates=3 :: rows=8
+feedback-detail-drawer.png :: 步骤反馈详情 :: snapshot=1 :: instance=1
+release-notes-draft.png :: row_status=accepted :: 共 2 条
+release_notes_content :: - [签署入驻协议] “纸质合同邮寄”这一步对已经用电子签的会员不适用，流程里没有跳过入口。 | - [资质初审] “资质材料清单”只写了要营业执照，没有说明分支机构是否需要单独提交母公司证照。
+
+EXIT=0

@@ -1,0 +1,27 @@
+﻿\$ npm test
+
+> sop-feedback-console@0.1.0 test
+> vitest run
+
+
+ RUN  v5.1.2 E:/AI接单/Clawhunt-5/delivery/work/2585/repo
+
+ ✓ src/test/filter-list.test.tsx (3 tests) 895ms
+   ✓ 列表分组与筛选 (3)
+     ✓ 切换「不适用」筛选后页面只显示对应反馈 883ms
+ ✓ src/test/ac3-release-notes.test.tsx (2 tests) 1401ms
+   ✓ AC3 纳入下个版本的反馈进入 release_notes 草稿 (2)
+     ✓ 采纳并勾选「纳入下个版本」后，发布弹窗的 release_notes 草稿包含该反馈 1068ms
+     ✓ 未勾选「纳入下个版本」的采纳不会进入 release_notes 328ms
+ ✓ src/test/ac2-reject-requires-reply.test.tsx (3 tests) 1633ms
+   ✓ AC2 不采纳必须填写回复 (3)
+     ✓ 详情抽屉中不填回复点击「不采纳」，无法提交且反馈仍为待处理 728ms
+     ✓ 填写回复后可以提交，状态变为已不采纳并记录回复 897ms
+
+ Test Files  3 passed (3)
+      Tests  8 passed (8)
+   Start at  23:09:58
+   Duration  14.49s (import 61%, transform 19%, tests 10%, environment 9%, setup 2%)
+
+
+EXIT=0
