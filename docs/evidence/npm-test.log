@@ -1,10 +1,10 @@
-﻿\$ npm test
+﻿$ npm test
 
 > sop-feedback-console@0.1.0 test
 > vitest run
 
 
- RUN  v5.1.2 E:/AI接单/Clawhunt-5/delivery/work/2585/repo
+ RUN  v5.1.2 (项目根目录)
 
  ✓ src/test/filter-list.test.tsx (3 tests) 895ms
    ✓ 列表分组与筛选 (3)

@@ -1,4 +1,4 @@
-﻿\$ npm run typecheck
+﻿$ npm run typecheck
 
 > sop-feedback-console@0.1.0 typecheck
 > tsc --noEmit
